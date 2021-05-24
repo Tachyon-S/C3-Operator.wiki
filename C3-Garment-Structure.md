@@ -41,7 +41,7 @@ A Section starts with
 | Datatype | Length  |  Name |  Value |  Comments |
 |----------|---------|-------|--------|--------|
 | String  | 3  |  Section Type |  "PHY" or "MOT" |   |
-|  Byte |   |  Subtype |   |   |
+|  Byte |   |  Subtype |   |  PHY is either 0x34 or 0x20 |
 |  Int32 |   |  Section Size |   | Use it in the parsing process to jump to the next section address  |
 | Section Information | | | | Depends on the section type. Check below |
 
