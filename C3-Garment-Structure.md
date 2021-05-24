@@ -45,7 +45,7 @@ A Section starts with
 |  Int32 |   |  Section Size |   | Use it in the parsing process to jump to the next section address  |
 | Section Information | | | | Depends on the section type. Check below |
 
-PHY section information with type 0x34
+PHY section information with subtype 0x34
 | Datatype | Length  |  Name |  Value |  Comments |
 |---|---|---|---|---|
 |  Int32 |   | Section Name Length  |   |   |
