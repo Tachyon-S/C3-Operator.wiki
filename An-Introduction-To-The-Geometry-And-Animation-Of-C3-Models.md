@@ -2,9 +2,9 @@
 
 # Textures
 
-## Seems
+### Seems
 
-## How C3 handles textures
+### How C3 handles textures
 
 # Bones
 
