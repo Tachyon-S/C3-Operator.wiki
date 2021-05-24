@@ -42,7 +42,7 @@ A Section starts with
 |----------|---------|-------|--------|--------|
 | String  | 3  |  Section Type |  "PHY" or "MOT" |   |
 |  Byte |   |  Subtype |   |   |
-|  Int32 |   |  Section Size |   | Using it in the parsing process to jump to the next section address  |
+|  Int32 |   |  Section Size |   | Use it in the parsing process to jump to the next section address  |
 | Section Information | | | | Depends on the section type. Check below |
 
 PHY section information
