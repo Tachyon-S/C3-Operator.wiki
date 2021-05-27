@@ -69,7 +69,7 @@ PHY section information
 | Int32  |   |   | 2 if ```Section Name = "v_body"``` otherwise 0  |  Unknown !! |
 |  Int32 |   |  Vertices Count |   |   |
 |  Int32 |   |  Vertices of Type 2 Count  |   | Suspicious!!  |
-| Array VERTIX_INFO[ ]  |  Vertices Count +<br>Vertices of Type 2 Count |  Vertices |   | ```VERTIX_INFO``` is ```VERTIX_INFO_1``` if ```subtype=0x34```<br>```VERTIX_INFO```  is ```VERTIX_INFO_2``` if ```subtype=0x20```|
+| Array VERTIX_INFO[ ]  |  Vertices Count +<br>Vertices of Type 2 Count |  Vertices |   | ```VERTIX_INFO``` is ```VERTIX_INFO_1``` if ```subtype=0x34```.<br>```VERTIX_INFO```  is ```VERTIX_INFO_2``` if ```subtype=0x20```|
 |  Int32 |   | Faces Count  |   |   |
 |  Int32 |   | Faces of Type 2 Count  |   | Suspicious!!  |
 | Array FACE_INFO[ ]  | Faces Count +<br>Faces of Type 2 Count | Faces  |   |   |
