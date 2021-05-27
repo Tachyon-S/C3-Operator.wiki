@@ -1,6 +1,6 @@
 # Helpful Structures
 We first define the following helpful structures.
-### VERTEX_INFO
+### VERTEX_INFO_1
 | Datatype | Length  |  Name |  Value |  Comments |
 |----------|---------|-------|--------|--------|
 |Float | | x position coordinate| | |
@@ -13,6 +13,22 @@ We first define the following helpful structures.
 |Int32  | |Second Bone Index | | |
 |Float | | First Bone weight| | |
 |Float | | Second Bone weight| | |
+
+### VERTEX_INFO_2
+| Datatype | Length  |  Name |  Value |  Comments |
+|----------|---------|-------|--------|--------|
+|Float | | x position coordinate| | |
+|Float | |y position coordinate | | |
+|Float | |z position coordinate | | |
+| Array Byte[ ] | 36 | | | Unknown !! |
+| Float| |u position coordinate | | position coordinate in texture image|
+| Float| |v position coordinate | | position coordinate in texture image|
+|Int32 | | | 0 | Unknown !! |
+| Int32 | | First Bone Index | | |
+|Int32  | |Second Bone Index | | |
+|Float | | First Bone weight| | |
+|Float | | Second Bone weight| | |
+
 
 ### FACE_INFO
 | Datatype | Length  |  Name |  Value |  Comments |
@@ -45,17 +61,18 @@ A Section starts with
 |  Int32 |   |  Section Size |   | Use it in the parsing process to jump to the next section address  |
 | Section Information | | | | Depends on the section type. Check below |
 
-PHY section information with subtype 0x34
+PHY section information
 | Datatype | Length  |  Name |  Value |  Comments |
 |---|---|---|---|---|
 |  Int32 |   | Section Name Length  |   |   |
 |  String | Section Name Length    |  Section Name |   |   |
-| Int32  |   |   |   |  Unknown !! |
+| Int32  |   |   | 2 if ```Section Name = "v_body"``` otherwise 0  |  Unknown !! |
 |  Int32 |   |  Vertices Count |   |   |
-|  Int32 |   |   |   | Unknown !!  |
-| Array VERTIX_INFO[ ]  |  Vertices Count |  Vertices |   | |
+|  Int32 |   |  Vertices of Type 2 Count  |   | Suspicious!!  |
+| Array VERTIX_INFO[ ]  |  Vertices Count +<br>Vertices of Type 2 Count |  Vertices |   | ```VERTIX_INFO``` is ```VERTIX_INFO_1``` if ```subtype=0x34```<br>```VERTIX_INFO```  is ```VERTIX_INFO_2``` if ```subtype=0x20```|
 |  Int32 |   | Faces Count  |   |   |
-| Array FACE_INFO[ ]  | Faces Count  | Faces  |   |   |
+|  Int32 |   | Faces of Type 2 Count  |   | Suspicious!!  |
+| Array FACE_INFO[ ]  | Faces Count +<br>Faces of Type 2 Count | Faces  |   |   |
 
 MOT section information
 | Datatype | Length  |  Name |  Value |  Comments |
