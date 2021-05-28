@@ -76,6 +76,5 @@ MOT section information
 |String | 4| | "KKEY" or ...| Related to animation probably|
 | Int32 | | | | Unknown !! |
 |Array BONE_INFO[ ] | Bones Count| | | |
-| Float | | | | Unkwon !! |
-| Float | | | | Unkwon !! |
+| Float | | | 0 | Unkwon !! |
 
