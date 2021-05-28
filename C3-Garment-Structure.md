@@ -38,13 +38,7 @@ We first define the following helpful structures.
 | Int16| |Third Vertex Index | | |
 
 ### BONE_INFO
-| Datatype | Length  |  Name |  Value |  Comments |
-|----------|---------|-------|--------|--------|
-| Array Byte[ ] | 48 | | | Unknown !! |
-| Float| | x position coordinate | | |
-|Float | |y position coordinate  | | |
-|Float | |z position coordinate  | | |
-| Int32| | | | Unknown !! |
+The structure is basically the `world matrix` of the bone written as a sequence of floats column after column.
 
 # C3 Structure
 
